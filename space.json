@@ -1,0 +1,13 @@
+{
+  "title": "cifar-10-image-classifier",
+  "sdk": "streamlit",
+  "sdk_version": "1.25.0",
+  "app_file": "streamlit_app.py",
+  "requirements": [
+    "torch",
+    "torchvision",
+    "streamlit",
+    "pillow",
+    "numpy"
+  ]
+}
